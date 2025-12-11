@@ -188,7 +188,7 @@ public class Main {
 }
 question 10
 */
-
+/*
 import java.util.*;
 public class Main {
     public static void main(String[] args) {
@@ -206,3 +206,67 @@ public class Main {
         }
     }
 }
+*/
+
+/*
+Question 11
+
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the number of rows(M): ");
+        int m = sc.nextInt();
+        System.out.println("Enter the number of columns(n): ");
+        int n = sc.nextInt();
+        int arr[][] = new int[m][n];
+        System.out.println("Enter M+N numbers");
+        for(int i=0;i<m;i++){
+            for (int j=0;j<n;j++){
+                arr[i][j]=sc.nextInt();
+            }
+        }
+        for(int i=0;i<m;i++){
+            for(int j=0;j<n;j++){
+                System.out.print(arr[i][j]+" ");
+            }
+            System.out.println();
+        }
+        sc.close();
+    }
+}
+*/
+/*
+question 12
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter N: ");
+        int n = sc.nextInt();
+        int[] a= new int[n];
+        System.out.println("Enter " + n + " integers:");
+        for (int i = 0; i < n; i++) a[i] = sc.nextInt();
+        int count=0;
+        List<String> triplets=new ArrayList<>();
+        for (int i=0;i<n-2;i++){
+            for (int j=i+1;j<n-1;j++){
+                for (int k=j+1;k<n;j++){
+                    if(a[i]+a[j]+a[k]==0){
+                        count++;
+                        triplets.add("(" + a[i] + ", " + a[j] + ", " + a[k] + ")");
+                    }
+                }
+            }
+        }
+        System.out.println("Number of distinct triplets: " + count);
+        if (count > 0) {
+            System.out.println("Triplets:");
+            for (String t : triplets) System.out.println(t);
+        }
+        sc.close();
+    }
+}
+
+ */
